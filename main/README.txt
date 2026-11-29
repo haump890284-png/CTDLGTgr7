@@ -31,4 +31,4 @@ Luu y:
 2. Tree.h la noi duy nhat dinh nghia Person, ChildNode, SpouseNode va FamilyTree.
 3. linkedList.h chi khai bao ham; linkedList.cpp chua phan cai dat.
 4. Tra cuu quan he chon thanh vien theo ID de tranh nham nguoi khi trung ho ten.
-5. Mo hinh hien tai chi luu mot con tro cha (Person::cha); danh sach vo/chong dang luu ten, chua phan biet ro cha va me.
+5.phan biet gioi tinh, cha ruot (chaRuot), me ruot (meRuot) va lien ket vo/chong hai chieu bang Person*
