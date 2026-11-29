@@ -1,28 +1,32 @@
 1
 Nguyen Van A
+1
 1965
 2020
 2
 Nguyen Van A
+
 Nguyen Van B
-con trai
+1
 1995
 0
-
+0
 2
 Nguyen Van A
+
 Nguyen Thi C
-con gai
+2
 1996
 0
-
+0
 2
+
 Nguyen Thi C
 Nguyen Van D
-con trai
+1
 2022
 0
-
+0
 abc
 12a
 4
@@ -35,38 +39,48 @@ abc
 4
 3
 0
-11
-3
-1
-Tran Van X
-11
-3
-3
-Tran Van X
-Tran Van Y
-11
-3
-2
-Tran Van Y
-11
-3
-0
 2
 Nguyen Van A
+
 Nguyen Van E
-con trai
+1
 2000
 1995
 2000
 0
+0
+2
+Nguyen Van A
 
+Tran Van X
+1
+1994
+0
+0
+11
+3
+1
+6
+11
+3
+3
+6
+Tran Van Y
+11
+3
+2
+6
+11
+3
+0
 2
 Nguyen Van B
+
 Nguyen Van B
-con trai
+1
 2023
 0
-
+0
 5
 Nguyen Van B
 9

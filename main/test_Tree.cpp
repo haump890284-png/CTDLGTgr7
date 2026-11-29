@@ -35,24 +35,24 @@ int main() {
     kiemTra(chieuCao(t.root) == -1, "Chieu cao cay rong = -1");
 
     cout << "== TC2: Tao cu to va them thanh vien ==\n";
-    Person* a = taoCuTo(t, "Nguyen Van An", 1920, 1990);
+    Person* a = taoCuTo(t, "Nguyen Van An", 1920, 1990, GioiTinh::Nam);
     kiemTra(a != nullptr && t.root == a && a->id == 1, "Tao cu to thanh cong, ID = 1");
-    kiemTra(taoCuTo(t, "Nguoi khac", 1900, 0) == nullptr, "Khong tao duoc cu to thu 2");
+    kiemTra(taoCuTo(t, "Nguoi khac", 1900, 0, GioiTinh::Nam) == nullptr, "Khong tao duoc cu to thu 2");
 
-    Person* b = TaoNode(t, "Nguyen Van Binh", "con trai", 1945, 2010);
-    Person* c = TaoNode(t, "Nguyen Thi Cuc",  "con gai",  1948, 0);
-    Person* d = TaoNode(t, "Nguyen Van Dung", "con trai", 1952, 0);
+    Person* b = TaoNode(t, "Nguyen Van Binh", "con trai", 1945, 2010, GioiTinh::Nam);
+    Person* c = TaoNode(t, "Nguyen Thi Cuc",  "con gai",  1948, 0,    GioiTinh::Nu);
+    Person* d = TaoNode(t, "Nguyen Van Dung", "con trai", 1952, 0,    GioiTinh::Nam);
     themVaoCay(t, a, b); themVaoCay(t, a, c); themVaoCay(t, a, d);
-    Person* e = TaoNode(t, "Nguyen Van Em",   "con trai", 1970, 0);
-    Person* f = TaoNode(t, "Nguyen Thi Phuong","con gai", 1973, 0);
+    Person* e = TaoNode(t, "Nguyen Van Em",   "con trai", 1970, 0,    GioiTinh::Nam);
+    Person* f = TaoNode(t, "Nguyen Thi Phuong","con gai", 1973, 0,    GioiTinh::Nu);
     themVaoCay(t, b, e); themVaoCay(t, b, f);
-    Person* g = TaoNode(t, "Nguyen Van An",   "con trai", 1995, 0);   // trung ten cu to
+    Person* g = TaoNode(t, "Nguyen Van An",   "con trai", 1995, 0,    GioiTinh::Nam);   // trung ten cu to
     ThemCon(e, g);
 
     kiemTra(a->con->p == b && a->con->next->p == c && a->con->next->next->p == d,
             "Thu tu con giu dung: Binh -> Cuc -> Dung");
     kiemTra(g->cha == e && e->cha == b && b->cha == a, "Con tro nguoc 'cha' dung");
-    Person* x = TaoNode(t, "Nguoi thua", "con trai", 1990, 0);
+    Person* x = TaoNode(t, "Nguoi thua", "con trai", 1990, 0, GioiTinh::Nam);
     kiemTra(!themVaoCay(t, nullptr, x), "Khong gan duoc nguoi thu 2 lam cu to");
     delete x;
 
@@ -78,10 +78,10 @@ int main() {
     kiemTra(demSoLa(t.root) == 4, "So la (chua co con) = 4: Cuc, Dung, Phuong, An(1995)");
 
     cout << "== TC5: Them the he moi phia tren cu to ==\n";
-    Person* sai = TaoNode(t, "Sinh sau", "", 1930, 0);
+    Person* sai = TaoNode(t, "Sinh sau", "", 1930, 0, GioiTinh::Nam);
     kiemTra(!themCuToMoi(t, sai, "con trai"), "Cu to moi sinh sau cu to cu -> tu choi");
     delete sai;
-    Person* z = TaoNode(t, "Nguyen Van To", "", 1890, 1960);
+    Person* z = TaoNode(t, "Nguyen Van To", "", 1890, 1960, GioiTinh::Nam);
     kiemTra(themCuToMoi(t, z, "con trai"), "Them cu to moi thanh cong");
     kiemTra(t.root == z && a->cha == z && a->quanHe == "con trai" && z->quanHe == "cu to",
             "Goc doi sang cu to moi, cu to cu thanh con");
